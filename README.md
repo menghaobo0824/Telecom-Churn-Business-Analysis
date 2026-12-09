@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![pipeline](https://github.com/menghaobo0824/Telecom-Churn-Business-Analysis/actions/workflows/ci.yml/badge.svg)
 
-**仓库速览**：15 条 SQL · 15 份查询结果 CSV · 3 页 BI 看板 · 3 个 notebook · 1 套流失预测模型 · 1 份 A/B 实验设计
+**仓库速览**：18 条 SQL · 18 份查询结果 CSV · 3 页 BI 看板 · 3 个 notebook · 1 套流失预测模型 · 1 份 A/B 实验设计
 
 ---
 
@@ -20,7 +20,7 @@
 - [2. 仓库结构](#2-仓库结构)
 - [3. 快速开始](#3-快速开始)
 - [4. 分析方法](#4-分析方法)
-  - [4.1 SQL：15 条脚本](#41-sql15-条脚本)
+  - [4.1 SQL：18 条脚本](#41-sql18-条脚本)
   - [4.2 机器学习：给用户排队](#42-机器学习给用户排队)
   - [4.3 A/B 实验：验证挽留动作](#43-ab-实验验证挽留动作)
   - [4.4 BI 看板](#44-bi-看板)
@@ -50,7 +50,7 @@
 
 ```
 telecom-churn-analysis/
-├── sql/                     # 15 条 SQL，每条带业务注释
+├── sql/                     # 18 条 SQL，每条带业务注释
 ├── src/
 │   ├── clean.py             # 清洗 + IQR 封顶 + 可选写入 MySQL
 │   ├── make_demo_data.py    # 生成同构演示数据（无原始数据时跑通流水线）
@@ -73,7 +73,7 @@ telecom-churn-analysis/
 │   ├── telco.csv            # 原始数据 7,043 × 21
 │   └── README.md            # 字段字典（21 列）
 ├── results/
-│   ├── sql/                 # 15 份查询结果 CSV
+│   ├── sql/                 # 18 份查询结果 CSV
 │   └── ml/                  # 模型指标、特征重要性、4 张图
 └── .github/workflows/
     ├── ci.yml               # 推送即跑：SQL 校验 + 清洗 + A/B
@@ -117,7 +117,7 @@ python src/ml_churn.py --data data/telco.csv --out results/ml --n-jobs 1
 
 ## 4. 分析方法
 
-### 4.1 SQL：15 条脚本
+### 4.1 SQL：18 条脚本
 
 脚本在 [`sql/`](sql/)，索引和业务目的见 [`sql/README.md`](sql/README.md)。按用途分四组：
 

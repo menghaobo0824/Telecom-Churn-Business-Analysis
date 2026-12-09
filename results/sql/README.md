@@ -1,6 +1,6 @@
-# 查询结果（15 条 SQL 的原始输出）
+# 查询结果（18 条 SQL 的原始输出）
 
-这 15 个 CSV 是 `sql/` 目录下对应脚本在 `data` 表（7,043 行）上的**真实执行结果**，
+这 18 个 CSV 是 `sql/` 目录下对应脚本在 `data` 表（7,043 行）上的**真实执行结果**，
 直接由 MySQL 客户端导出，未做任何二次加工。
 
 用途：
@@ -25,6 +25,9 @@
 | `q13_value_king.csv` | [Q13](../../sql/13_value_king_dense_rank.sql) | 4 | 新客/老客各自的消费之王 |
 | `q14_high_risk_profile.csv` | [Q14](../../sql/14_high_risk_profile_cte.sql) | 5 | 四特征叠加的终极高危名单 |
 | `q15_lead_tracking.csv` | [Q15](../../sql/15_lead_value_tracking.sql) | 20 | 相邻排名用户的消费差，用于分档定价 |
+| `q16_data_quality.csv` | [Q16](../../sql/16_data_quality_check.sql) | 1 | 六项质量校验全部通过（空值/重复/越界均为 0） |
+| `q17_churn_contribution.csv` | [Q17](../../sql/17_churn_contribution_decomposition.sql) | 12 | 月付+电子支票贡献 53.18% 流失人数，lift 2.02 |
+| `q18_risk_scoring.csv` | [Q18](../../sql/18_churn_risk_scoring.sql) | 1869 | 打分后 P1 460 人 / P2 820 人 / P3 589 人 |
 
 ## 复现方式
 
